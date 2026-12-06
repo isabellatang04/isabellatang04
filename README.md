@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="prompt-dark.svg"><img src="prompt-light.svg" alt="~/present › an engineer who designs"></picture>
 
-I study engineering at UofT with a minor in AI. I'm into machine learning and user-centred design, and I like building things people find easy to use.
+I'm a senior engineering student at the University of Toronto, minoring in AI and Engineering Business. I'm super interested in machine learning and user-centred design, and I like building things people genuinely find easy and enjoyable to use.
 
 Check out my website: [isabellaytang.com](https://isabellaytang.com)
 
