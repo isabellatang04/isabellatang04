@@ -1,6 +1,6 @@
-# Hi, I'm Isabella
+<p><img src="hello.svg" alt="Hi, I'm Isabella"></p>
 
-<img src="typing.svg" alt="~/present › an engineer who designs">
+<p><img src="typing.svg" alt="~/present › an engineer who designs"></p>
 
 I'm an engineering student at the University of Toronto, minoring in AI and Engineering Business. I'm super interested in machine learning, healthcare engineering and user-centred design. I like building things people genuinely find easy and enjoyable to use!
 
