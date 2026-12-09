@@ -10,6 +10,6 @@ Check out my website: [isabellaytang.com](https://isabellaytang.com)
 
 <img src="stack.svg" alt="Python, TypeScript, Go, C++, React, SwiftUI, FastAPI, PostgreSQL, PyTorch, AWS, Docker and Figma">
 
-Away from my laptop I'm cooking, baking, at pilates or playing piano.
+Away from my laptop, I'm probably cooking, baking, at pilates or playing piano!
 
 Say hi: [email](mailto:isabellatang04@outlook.com) · [LinkedIn](https://www.linkedin.com/in/isabella-tang-0a482a22a/)
